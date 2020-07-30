@@ -1,4 +1,4 @@
-### 🎲 Java - Single Uri
+### <code><img width="8%" src="https://www.vectorlogo.zone/logos/java/java-ar21.svg"> Single Uri</code>
   
 #### 💫 Initialization
 
