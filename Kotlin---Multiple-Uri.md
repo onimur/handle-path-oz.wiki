@@ -1,4 +1,4 @@
-### 🎲 Kotlin- Multiple Uri
+### <code><img width="8%" src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-ar21.svg"> Multiple Uri</code>
 
 #### 💫 Initialization
 
